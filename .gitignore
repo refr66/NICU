@@ -1,0 +1,9 @@
+build/
+*.o
+moc_*
+ui_*
+qrc_*
+moc_predefs.h
+Makefile
+.qmake.stash
+NICU

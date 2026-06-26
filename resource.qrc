@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/">
+        <file>hisdata.txt</file>
+        <file>images/progress_back.png</file>
+        <file>images/progress_front.png</file>
+        <file>images/danger.png</file>
+        <file>images/lock.png</file>
+        <file>images/unlock.png</file>
+        <file>images/breathgif.gif</file>
+        <file>images/heart.png</file>
+        <file>images/blood.png</file>
+        <file>images/pressure.png</file>
+        <file>images/breath.png</file>
+        <file>images/bg.png</file>
+        <file>images/close.png</file>
+    </qresource>
+</RCC>
